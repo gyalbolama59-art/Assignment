@@ -117,26 +117,33 @@ gsap.fromTo(
     }
 );
 
-//Community section animation
 
-//Animation for Image
+/* ==========================
+   COMMUNITY SECTION ANIMATION
+========================== */
 
-gsap.from(".community-image",{
+// Animate Community Image
+
+gsap.from(".community-image", {
+
     opacity: 0,
     x: -80,
     duration: 1.2,
     ease: "power3.out",
 
-    scrollTrigger:{
+    scrollTrigger: {
         trigger: ".community",
         start: "top 75%",
-        toggleActions: "play none none reverse",
+        toggleActions: "play none none reverse"
     }
+
 });
 
-//Animation for Community Heading
 
-gsa.from(".community-content h2", {
+// Animate Community Heading
+
+gsap.from(".community-content h2", {
+
     opacity: 0,
     x: 60,
     duration: 1,
@@ -146,29 +153,36 @@ gsa.from(".community-content h2", {
     scrollTrigger: {
         trigger: ".community",
         start: "top 75%",
-        toggleActions: "play none none reverse",
+        toggleActions: "play none none reverse"
     }
+
 });
 
-//Animation for Community Paragraphs
 
-gsap.from (".communtiy-content p:not(.section label)",{
-    opacity: 0,
-    y: 30,
-    duration: 0.8,
-    stagger: 0.2,
-    ease: "power2.out",
+// Animate Community Paragraphs
 
-    scrollTrigger:{
-        trigger: ".community",
-        start: "top 75%",
-        toggleActions: "play none none reverse",
+gsap.from(
+    ".community-content p:not(.section-label)",
+    {
+        opacity: 0,
+        y: 30,
+        duration: 0.8,
+        stagger: 0.2,
+        ease: "power2.out",
+
+        scrollTrigger: {
+            trigger: ".community",
+            start: "top 75%",
+            toggleActions: "play none none reverse"
+        }
     }
-});
+);
 
-//Animation for buttons
 
-gsap.from(".communtiy-button",{
+// Animate Community Button
+
+gsap.from(".community-button", {
+
     opacity: 0,
     y: 20,
     duration: 0.8,
@@ -178,6 +192,7 @@ gsap.from(".communtiy-button",{
     scrollTrigger: {
         trigger: ".community",
         start: "top 75%",
-        toggleActions: "play none none reverse",
+        toggleActions: "play none none reverse"
     }
+
 });
