@@ -318,6 +318,81 @@ body{
 
 
 /* ==========================
+   COMMUNITY CONTENT
+========================== */
+
+.community-content {
+    max-width: 550px;
+}
+
+.community-content h2 {
+    font-size: clamp(35px, 4vw, 52px);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.community-content h2 span {
+    color: #86A789;
+}
+
+.community-content p:not(.section-label) {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* Community Button */
+
+.community-button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 16px 28px;
+    background-color: #263F35;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s ease;
+}
+
+.community-button:hover {
+    background-color: #86A789;
+    transform: translateY(-3px);
+}
+
+/* Community Responsive Design */
+
+@media (max-width: 900px) {
+
+    .community-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .community-image {
+        height: 400px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .community {
+        padding: 70px 6%;
+    }
+
+    .community-image {
+        height: 300px;
+    }
+
+    .community-content h2 {
+        font-size: 36px;
+    }
+
+}
+
+
+
+/* ==========================
    EVENTS RESPONSIVENESS
 ========================== */
 
