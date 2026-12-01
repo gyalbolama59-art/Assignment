@@ -116,3 +116,68 @@ gsap.fromTo(
         }
     }
 );
+
+//Community section animation
+
+//Animation for Image
+
+gsap.from(".community-image",{
+    opacity: 0,
+    x: -80,
+    duration: 1.2,
+    ease: "power3.out",
+
+    scrollTrigger:{
+        trigger: ".community",
+        start: "top 75%",
+        toggleActions: "play none none reverse",
+    }
+});
+
+//Animation for Community Heading
+
+gsa.from(".community-content h2", {
+    opacity: 0,
+    x: 60,
+    duration: 1,
+    delay: 0.2,
+    ease: "power3.out",
+
+    scrollTrigger: {
+        trigger: ".community",
+        start: "top 75%",
+        toggleActions: "play none none reverse",
+    }
+});
+
+//Animation for Community Paragraphs
+
+gsap.from (".communtiy-content p:not(.section label)",{
+    opacity: 0,
+    y: 30,
+    duration: 0.8,
+    stagger: 0.2,
+    ease: "power2.out",
+
+    scrollTrigger:{
+        trigger: ".community",
+        start: "top 75%",
+        toggleActions: "play none none reverse",
+    }
+});
+
+//Animation for buttons
+
+gsap.from(".communtiy-button",{
+    opacity: 0,
+    y: 20,
+    duration: 0.8,
+    delay: 0.5,
+    ease: "power2.out",
+
+    scrollTrigger: {
+        trigger: ".community",
+        start: "top 75%",
+        toggleActions: "play none none reverse",
+    }
+});
