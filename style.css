@@ -535,3 +535,62 @@ body{
         font-size: 36px;
     }
 }
+
+/*Testimonial Section*/
+
+.testimonials{
+    padding: 100px 7%;
+    background-color: #EAEDE4;
+}
+
+/*Testimonial Containers*/
+.testimonials-container{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(o, 1fr));
+    gap: 30px;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+/*testimonial card*/
+.testimonial-card{
+    background-color: #F5F5ED;
+    padding: 35px;
+    border-radius: 22px;
+    transition: transform 0.3s ease, box shadow 0.3 ease;
+}
+
+.testimonial-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(36, 62, 51, 0.12);
+}
+
+/*Quote Icon*/
+.quote-icon{
+    font-size: 65px;
+    line-height: 1;
+    color: #86A789;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/*testimonial text*/
+.testimonial-card p{
+    font-size: 16px;
+    line-height: 1.8;
+    color: #40564B;
+    margin-bottom: 30px;
+}
+
+/*Member Details*/
+
+.testimonial-person h3{
+    font-size: 19px;
+    margin-bottom: 7px;
+    color: #263F35;
+}
+
+.testimonial-person span{
+    font-size: 14px;
+    color: #86A789;
+}
